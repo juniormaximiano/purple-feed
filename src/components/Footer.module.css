@@ -1,0 +1,23 @@
+.footer {
+  background: var(--gray-800);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 0;
+  border-top: 2px solid var(--purple-500);
+  position: relative;
+  height: auto;
+}
+
+.copyright {
+  margin: 0;
+  color: white;
+  font-size: 0.9rem;
+}
+
+.backToTopWrapper {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+}

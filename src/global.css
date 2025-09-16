@@ -1,0 +1,53 @@
+:root {
+    
+    --white: #fff;
+    --gray-100: #e1e1e6;
+    --gray-300: #c4c4cc;
+    --gray-400: #8d8d99;
+    --gray-600: #323238;
+    --gray-700: #29292e;
+    --gray-800: #202024;
+    --gray-900: #121214;
+
+    --purple-500: #7c3aed;
+
+    --purple-400: #8b5cf6;
+    
+    --purple-100: #ede9fe;
+
+    --purple-300: #9d7af9; 
+
+    --purple-900: #0e0511;
+
+    --green-: #204d2b;
+
+
+
+}
+
+
+:focus{
+    outline: 2px solid var(--purple-500)
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+}
+
+body {
+    background: var(--gray-900);
+    color: var(--gray-300);
+    -webkit-font-smoothing: antialiased;
+}
+
+body,
+input,
+textarea,
+button {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.6;
+}

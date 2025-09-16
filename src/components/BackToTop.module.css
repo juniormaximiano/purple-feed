@@ -1,0 +1,22 @@
+.backToTop {
+  position: fixed;
+  right: 20px;
+  bottom: -79%;
+  transform: translateY(50%);
+  background-color: #2c2c2c;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+.backToTop {
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.backToTop:not([style*="display: none"]) {
+  opacity: 1;
+}

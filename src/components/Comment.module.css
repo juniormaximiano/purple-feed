@@ -1,0 +1,87 @@
+.Comment {
+    margin-top: 1.5rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.Comment>img {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 8px;
+    outline: 2px solid var(--green-)
+}
+
+.commentBox {
+    flex: 1;
+    background-color: var(--gray-900);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+
+.Comment header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.authorAndTime strong {
+    display: block;
+    font-size: 0.875rem;
+    line-height: 1.6;
+}
+
+.authorAndTime time {
+    display: block;
+    font-size: 0.75rem;
+    line-height: 1.6;
+    color: var(--gray-400)
+}
+
+
+.Comment button {
+    background: transparent;
+    border: 0px
+}
+
+.Comment header button {
+    border: 0px;
+    color: var(--gray-400);
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.Comment footer button {
+    color: var(--gray-400);
+    border-radius: 4px;
+
+}
+
+.Comment header button:hover {
+    transform: scale(1.10);
+    transition: all 0.3s ease;
+    color: var(--red-500);
+
+}
+
+.Comment footer button:hover {
+    transform: scale(1.10);
+    transition: all 0.3s ease;
+    color: var(--purple-300);
+
+}
+
+.commentBox p {
+    margin-top: 1rem;
+    color: var(--gray-300)
+}
+
+.commentBox footer {
+    margin-top: 1rem;
+}
+
+.commentBox footer button span::before {
+    content: "\2022";
+    padding: 0 0.25rem;
+
+}

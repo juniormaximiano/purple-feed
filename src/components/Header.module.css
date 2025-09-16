@@ -1,0 +1,11 @@
+
+
+.header {
+    background: var(--gray-800);
+    display: flex;
+    justify-content: center;
+    height: 90px;
+    padding: 1rem 0;
+    border-bottom: 2px solid var(--purple-500) 
+}
+
