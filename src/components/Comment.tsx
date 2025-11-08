@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Avatar } from './Avatar';
 import styles from './Comment.module.css';
 import { TrashSimpleIcon } from "@phosphor-icons/react";
+import neoMatrixImage from '../assets/neomatrix.jpg'
 
 
 interface CommentProps {
@@ -28,7 +29,7 @@ export function Comment({ content, onDeleteComment }: CommentProps) {
         <div className={styles.Comment}>
             <Avatar
                 hasBorder={false}
-                src="https://en.idei.club/uploads/posts/2023-06/1687793326_en-idei-club-p-neo-matrix-dizain-instagram-1.jpg"
+                src={neoMatrixImage}
                 alt="Cyber"
             />
 
